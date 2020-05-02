@@ -2,7 +2,9 @@
 
 The `Prefix` and `Token` fields are relatively straightforward.  
 For example, if `Prefix` is set to `.`, then the commands are in the form of `.[commandName]`.  
-Meanwhile, the `Token` is a valid Discord bot token. To get one, see https://discordapp.com/developers/applications.
+Meanwhile, the `Token` is a valid Discord bot token. To get one, see https://discordapp.com/developers/applications or https://www.writebots.com/discord-bot-token/. 
+
+**Reminder:** Never share your Discord Bot Token with anyone.
 
 ## The Activity fields
 
