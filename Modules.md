@@ -2,7 +2,7 @@
 
 Each command within each module can be described by its various properties. For example, a generic `.say` command can be detailed as follows:
 
-**Command:** say <message> <br />
+**Command:** say `<message>` <br />
 **Aliases:** none <br />
 **Preconditions:** Administrator <br />
 **Parameters:** `<message>` - The message the user wishes the bot to say; <br />
