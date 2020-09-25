@@ -22,3 +22,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** None <br />
 **Description:** View the list of user IDs that will be banned when they join the server. <br />
 **Expected Result:** Bot will reply with a paginated list of all user IDs that it will ban when they join. <br />
+
+**Command:** `removeautoban <userid>` <br />
+**Aliases:** None <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<userid>` - The user ID that should be removed from the list; <br />
+**Description:** Remove a specified user ID from the list of autobanned users. <br />
+**Expected Result:** Bot will remove the specified user from the list of user IDs that would be banned when they joined the server. <br />
