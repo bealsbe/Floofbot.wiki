@@ -38,3 +38,15 @@ The random responses are stored as a list with three parameters that are used.
 * The `Input` parameter specifies the regex that is used. This regex will return matches if it is successful. It should be noted that the escape character (`\`) must be used to escape special characters.
 * The `Response` field specifies what the bot will respond with if there is a regex match
 * The `Probability` field specifies the probability from 0 to 1 that the bot will respond with the response if there is a regex match.
+
+## Raid Protection Fields
+
+These fields are used to configure the values that are used within the raid protection service.
+
+* `MaxMentionCount` specified the maximum number of mentions that a user can put in one message before the bot takes action on the user
+* `ForgivenDuration` specifies the duration, in milliseconds, of when a user is forgiven after they have triggered the raid protection
+* `DurationForMaxMessages` specifies the rate at which users can send messages. This will trigger if there are more than 5 messages sent from the same user within this time frame.
+* `MaxNumberOfPunishments` specifies the number of times a user is warned by the raid protection system before they are muted/banned
+* `BotMessageDeletionDelay` specifies the duration between the bot sending a warning message, and the message being deleted
+* `RemovedPunishedUserDelay` specifies the delay before a user is removed from the list of punished users. If too many users are in the punished users list, the system warns the mods of a potential raid.
+* `MaxNumberPunishedUsers` specified the maximum number of users that can exist in the list of punished users before the bot informs the moderators of a potential raid.
