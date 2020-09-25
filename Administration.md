@@ -50,3 +50,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the usernote; <br />
 **Description:** Add a usernote for a user in the guild. <br />
 **Expected Result:** Bot will record various information about the usernote. This usernote will be linked to the user ID in the database. The bot will reply confirming the usernote has been logged. <br />
+
+**Command:** `purge <user>` <br />
+**Aliases:** p <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; <br />
+**Description:** Purge messages from a user. <br />
+**Expected Result:** The bot will search all channels in the guild and delete a set number of messages from the user in each channel. <br />
