@@ -57,3 +57,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; <br />
 **Description:** Purge messages from a user. <br />
 **Expected Result:** The bot will search all channels in the guild and delete a set number of messages from the user in each channel. <br />
+
+**Command:** `forgive <warning/usernote> <user>` <br />
+**Aliases:** None <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<warning/forgive>` - whether the user wants to forgive a warning or usernote; `<user>` - A user ID, mention, or username of the user that should be warned; <br />
+**Description:** Forgive a warning or a usernote. <br />
+**Expected Result:** The bot will provide the user with a list of usernotes and warning for the specified. The user will be able to specify which warning or usernote to forgive and this will be updated in the database.<br />
