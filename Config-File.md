@@ -1,3 +1,5 @@
+A sample configuration file with default values is provided and can be used by removing `.sample` from the extension of the file. The various fields in this YAML file will determine how various aspects of the bot will work.
+
 ## The Prefix and Token fields
 
 The `Prefix` and `Token` fields are relatively straightforward.  
