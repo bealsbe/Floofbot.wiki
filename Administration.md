@@ -29,3 +29,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** `<userid>` - The user ID that should be removed from the list; <br />
 **Description:** Remove a specified user ID from the list of autobanned users. <br />
 **Expected Result:** Bot will remove the specified user from the list of user IDs that would be banned when they joined the server. <br />
+
+**Command:** `kick <user> <reason>` <br />
+**Aliases:** k <br />
+**Preconditions:** KickMembers <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be banned; `<reason>` - The message the user wishes the bot to say; <br />
+**Description:** Kick a user from the guild. <br />
+**Expected Result:** Bot kicks the specified user from the guild. The bot will inform the user that they have been kicked and why. <br />
