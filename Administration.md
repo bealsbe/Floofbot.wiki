@@ -43,3 +43,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the warning; <br />
 **Description:** Warn a user in the guild. <br />
 **Expected Result:** Bot will record various information about the warning. This warning will be linked to the user ID in the database. The bot will reply confirming the warning has been sent and will inform the user about their warning. <br />
+
+**Command:** `usernote <user> <reason>` <br />
+**Aliases:** un <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the usernote; <br />
+**Description:** Add a usernote for a user in the guild. <br />
+**Expected Result:** Bot will record various information about the usernote. This usernote will be linked to the user ID in the database. The bot will reply confirming the usernote has been logged. <br />
