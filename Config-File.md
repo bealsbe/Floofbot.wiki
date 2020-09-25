@@ -50,3 +50,7 @@ These fields are used to configure the values that are used within the raid prot
 * `BotMessageDeletionDelay` specifies the duration between the bot sending a warning message, and the message being deleted
 * `RemovedPunishedUserDelay` specifies the delay before a user is removed from the list of punished users. If too many users are in the punished users list, the system warns the mods of a potential raid.
 * `MaxNumberPunishedUsers` specified the maximum number of users that can exist in the list of punished users before the bot informs the moderators of a potential raid.
+* `MaxNumberOfJoins` specifies the maximum number of joins that can occur within a specified time frame before the moderators are alerted about a possible raid
+* `UserJoinsDelay` specifies the duration in which a user is removed from the user join list after they join the server
+* `MaxNumberEmojis` specified the maximum number of custom and unicode emotes that can exist in a message before the bot warns the user
+* `MaxNumberSequentialCharacters` specifies the maximum number of times a letter can be repeated in a row before the bot warns the user 
