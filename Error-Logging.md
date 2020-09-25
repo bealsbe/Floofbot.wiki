@@ -12,6 +12,6 @@ These commands allow the administrators of a server to specify a channel where f
 **Command:** `toggle` <br />
 **Aliases:** None <br />
 **Preconditions:** Administrator<br />
-**Parameters:** `None <br />
+**Parameters:** None <br />
 **Description:** Toggles the fatal error logger. <br />
 **Expected Result:** The bot will only send fatal errors if it has been enabled. This toggle command allows the user to change the status of the logger..<br />
