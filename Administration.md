@@ -77,4 +77,25 @@ The administration module contains all commands related to the administrating an
 **Preconditions:** ManageMessages <br />
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be muted; `<duration>` - The duration of the mute. Either: s (seconds); m (minutes); h (hours) and d (days). For example, `2h30m` mutes a user for 2 hours and 30 minutes.<br />
 **Description:** Mute a user. <br />
-**Expected Result:** The bot will add a previously designed role to a user and will notify the user when they are muted and when they are unmuted.<br />
+**Expected Result:** The bot will add a previously designed role to a user and will notify the user when they are muted and when they are automatically unmuted. If no muted role exists, the bot will create one.<br />
+
+**Command:** `unmute <user>` <br />
+**Aliases:** None <br />
+**Preconditions:** ManageMessages <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be muted; <br />
+**Description:** Mute a user. <br />
+**Expected Result:** The bot will remove a previously designed role to a user and will notify the user when they are unmuted.<br />
+
+**Command:** `lock` <br />
+**Aliases:** None <br />
+**Preconditions:** ManageMessages <br />
+**Parameters:** None <br />
+**Description:** Lock a channel. <br />
+**Expected Result:** The bot will remove every role's `SendMessages` permissions for that channel.<br />
+
+**Command:** `unlock` <br />
+**Aliases:** None <br />
+**Preconditions:** ManageMessages <br />
+**Parameters:** None <br />
+**Description:** Unlock a channel. <br />
+**Expected Result:** The bot will restore every role's `SendMessages` permissions for that channel..<br />
