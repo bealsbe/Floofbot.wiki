@@ -61,6 +61,13 @@ The administration module contains all commands related to the administrating an
 **Command:** `forgive <warning/usernote> <user>` <br />
 **Aliases:** None <br />
 **Preconditions:** BanMembers <br />
-**Parameters:** `<warning/forgive>` - whether the user wants to forgive a warning or usernote; `<user>` - A user ID, mention, or username of the user that should be warned; <br />
+**Parameters:** `<warning/forgive>` - whether the user wants to forgive a warning or usernote; `<user>` - A user ID, mention, or username of the user that should be forgiven; <br />
 **Description:** Forgive a warning or a usernote. <br />
-**Expected Result:** The bot will provide the user with a list of usernotes and warning for the specified. The user will be able to specify which warning or usernote to forgive and this will be updated in the database.<br />
+**Expected Result:** The bot will provide the user with a list of usernotes and warning for the specified user that can be forgiven. The user will be able to specify which warning or usernote to forgive and this will be updated in the database.<br />
+
+**Command:** `unforgive <warning/usernote> <user>` <br />
+**Aliases:** None <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<warning/forgive>` - whether the user wants to unforgive a warning or usernote; `<user>` - A user ID, mention, or username of the user that should be unforgiven; <br />
+**Description:** Unforgive a warning or a usernote. <br />
+**Expected Result:** The bot will provide the user with a list of usernotes and warning for the specified user that can be unforgiven. The user will be able to specify which warning or usernote to unforgive and this will be updated in the database.<br />
