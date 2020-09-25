@@ -33,6 +33,13 @@ The administration module contains all commands related to the administrating an
 **Command:** `kick <user> <reason>` <br />
 **Aliases:** k <br />
 **Preconditions:** KickMembers <br />
-**Parameters:** `<user>` - A user ID, mention, or username of the user that should be banned; `<reason>` - The message the user wishes the bot to say; <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be kicked; `<reason>` - The message the user wishes the bot to say; <br />
 **Description:** Kick a user from the guild. <br />
 **Expected Result:** Bot kicks the specified user from the guild. The bot will inform the user that they have been kicked and why. <br />
+
+**Command:** `warn <user> <reason>` <br />
+**Aliases:** w <br />
+**Preconditions:** BanMembers <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the warning; <br />
+**Description:** Warn a user in the guild. <br />
+**Expected Result:** Bot will record various information about the warning. This warning will be linked to the user ID in the database. The bot will reply confirming the warning has been sent and will inform the user about their warning. <br />
