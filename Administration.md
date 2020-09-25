@@ -71,3 +71,10 @@ The administration module contains all commands related to the administrating an
 **Parameters:** `<warning/forgive>` - whether the user wants to unforgive a warning or usernote; `<user>` - A user ID, mention, or username of the user that should be unforgiven; <br />
 **Description:** Unforgive a warning or a usernote. <br />
 **Expected Result:** The bot will provide the user with a list of usernotes and warning for the specified user that can be unforgiven. The user will be able to specify which warning or usernote to unforgive and this will be updated in the database.<br />
+
+**Command:** `mute <user> <duration>` <br />
+**Aliases:** None <br />
+**Preconditions:** ManageMessages <br />
+**Parameters:** `<user>` - A user ID, mention, or username of the user that should be muted; `<duration>` - The duration of the mute. Either: s (seconds); m (minutes); h (hours) and d (days). For example, `2h30m` mutes a user for 2 hours and 30 minutes.<br />
+**Description:** Mute a user. <br />
+**Expected Result:** The bot will add a previously designed role to a user and will notify the user when they are muted and when they are unmuted.<br />
