@@ -1,5 +1,12 @@
 These commands allow the administrators of a server to specify a channel where fatal bot errors will be forwarded to.
 
+## Command group
+
+**Group:** `errorloggingconfig` <br/>
+**Aliases:** None <br/>
+**Preconditions:** Administrator <br/>
+**Required Context:** Guild <br/>
+
 ## Commands
 
 **Command:** `channel <channel>` <br />
