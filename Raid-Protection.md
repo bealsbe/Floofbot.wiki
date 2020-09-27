@@ -35,3 +35,17 @@ These commands allow users to assign and remove roles for themselves.
 **Parameters:** `<role>` - The role you wish to immune to the raid protection; <br/>
 **Description:** OPTIONAL: set a role that is immune to the effects of raid protection. <br/>
 **Expected Result:** The bot should ignore messages from this user and take no action if they breach the rules of the raid protection. <br/>
+
+**Command:** `toggle` <br/>
+**Aliases:** None <br/>
+**Preconditions:** None <br/>
+**Parameters:** None <br/>
+**Description:** Toggle the status of the raid protection system. <br/>
+**Expected Result:** Using this command should flip the state of the raid protection system in the database and inform the user about its new state. <br/>
+
+**Command:** `togglebans` <br/>
+**Aliases:** None <br/>
+**Preconditions:** None <br/>
+**Parameters:** None <br/>
+**Description:** Toggle whether users should be banned or muted if they trigger the raid protection too many times. <br/>
+**Expected Result:** Using this command should flip the state between banning and muting users in the database and inform the user about its new state. <br/>
