@@ -14,7 +14,7 @@
 <li> <a href="Help">Help</a> </li>
 <li> <a href="Event-Logging">Event Logging</a> </li>
 <li> <a href="ModMail">ModMail</a> </li>
-<li> <a href="Nickname-Alerts>Nickname Alerts</a> </li>
+<li> <a href="Nickname-Alerts">Nickname Alerts</a> </li>
 <li> <a href="Raid-Protection">Raid Protection</a> </li>
 <li> <a href="Tags">Tags</a> </li>
 <li> <a href="User-Assignable-Roles">User Assignable Roles</a> </li>
