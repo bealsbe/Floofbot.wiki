@@ -23,7 +23,7 @@
 <li> <a href="./Services">Services</a> </li>
 <ul>
 <li> <a href="./BackupService">Backup Service</a> </li>
-<li> <a href="/EventLoggerService">Event Logger Service</a> </li>
+<li> <a href="./EventLoggerService">Event Logger Service</a> </li>
 <li> <a href="./NicknameAlertService>Nickname Alert Service</a> </li>
 <li> <a href="./RaidProtectionService">Raid Protection Service</a> </li>
 </ul>
