@@ -1,4 +1,4 @@
-These commands allow users to assign and remove roles for themselves.
+These commands allow the administrators of a server to configure where alerts of inappropriate nicknames should be sent to.
 
 ## Command group
 **Command:** `nicknamealert` <br/>
