@@ -1,0 +1,3 @@
+The backup service is in charge of creating backups of the bot's database every day. It is currently hardcoded to initiate a backup at 2 AM UTC. In the configuration file, the maximum number of rotating backups can be changed (defaulting to 14), as well as the backup location and database location.
+
+Two scripts (one for Linux and one for Windows) are provided that should be sufficient for backing up the sqlite file-based database, located [here](https://github.com/bealsbe/Floofbot/tree/master/Floofbot/Scripts). These scripts are called by the bot automatically.
