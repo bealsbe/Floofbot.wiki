@@ -1,6 +1,7 @@
-These commands allow users to assign and remove roles for themselves.
+These commands allow the administrators of the server to config the automatic raid protection and the raid protection service.
 
 ## Command group
+
 **Command:** `raidconfig` <br/>
 **Aliases:** None <br/>
 **Preconditions:** Administrator <br/>
