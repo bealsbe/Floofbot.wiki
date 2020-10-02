@@ -19,14 +19,14 @@ These commands enable word/phrase filtering and which channels are monitored.
 **Command:** `filter add <word>` <br/>
 **Aliases:** None <br/>
 **Preconditions:** None <br/>
-**Parameters:** `<word>` - The word or phrase to filter. If there are spaces, use double quotes; <br/>
+**Parameters:** `<word>` - The word or phrase to filter; <br/>
 **Description:** Adds a new filtered word. <br/>
 **Expected Result:** The given word or phrase is now filtered. <br/>
 
 **Command:** `filter remove <word>` <br/>
 **Aliases:** None <br/>
 **Preconditions:** None <br/>
-**Parameters:** `<word>` - The word or phrase to remove from the filter. If there are spaces, use double quotes; <br/>
+**Parameters:** `<word>` - The word or phrase to remove from the filter; <br/>
 **Description:** Removes a word from the filter. <br/>
 **Expected Result:** The given word or phrase is no longer filtered. <br/>
 
