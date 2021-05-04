@@ -39,17 +39,24 @@ The administration module contains all commands related to the administrating an
 
 **Command:** `warn <user> <reason>` <br />
 **Aliases:** w <br />
-**Preconditions:** BanMembers <br />
+**Preconditions:** KickMembers <br />
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the warning; <br />
 **Description:** Warn a user in the guild. <br />
 **Expected Result:** Bot will record various information about the warning. This warning will be linked to the user ID in the database. The bot will reply confirming the warning has been sent and will inform the user about their warning. <br />
 
 **Command:** `usernote <user> <reason>` <br />
 **Aliases:** un <br />
-**Preconditions:** BanMembers <br />
+**Preconditions:** KickMembers <br />
 **Parameters:** `<user>` - A user ID, mention, or username of the user that should be warned; `<reason>` - The reason for the usernote; <br />
 **Description:** Add a usernote for a user in the guild. <br />
 **Expected Result:** Bot will record various information about the usernote. This usernote will be linked to the user ID in the database. The bot will reply confirming the usernote has been logged. <br />
+
+**Command:** `warnlog <optional user>` <br />
+**Aliases:** wl <br />
+**Preconditions:** None <br />
+**Parameters:** `<optional user>` - A user ID, mention, or username of the user to get warnings and notes of. Requires the KickMembers permission if viewing a user other than yourself; <br />
+**Description:** View warnings and usernotes for a user in the guild. <br />
+**Expected Result:** Bot will show a list of warnings, then usernotes for either the user that used the command, or the specified user. <br />
 
 **Command:** `purge <user>` <br />
 **Aliases:** p <br />
